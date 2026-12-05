@@ -206,7 +206,7 @@ module PaolinoStructuredData
 
   def graph(site, page, content)
     url = page["url"].to_s
-    return [person(site), website(site)] if ["/", "/index.html"].include?(url)
+    return [person(site), website(site), profile_page(site, page)] if ["/", "/index.html"].include?(url)
 
     post = page["collection"] == "posts"
     profile = page["entity_type"] == "Person" || url.match?(%r{/about/?\z})

@@ -1,27 +1,12 @@
 ---
 layout: default
-seo_title: Carmine Paolino | Software, Open Source & Music
-description: "AI frameworks, developer tools, and native apps by Carmine Paolino: founder of Plenty and the Floppy Disco collective, creator of RubyLLM, Berlin.rb organizer."
+seo_title: "Carmine Paolino: Ruby AI, RubyLLM and Open Source Tools"
+description: "Carmine Paolino builds AI products and open-source tools in Berlin: creator of RubyLLM, the Ruby AI framework, and founder of Plenty."
+image:
+  path: /images/og-home.png
+  width: 1200
+  height: 630
+  alt: "Carmine Paolino: I build AI products and the open-source tools under them."
 ---
 
-{% include author.html %}
-
-<div class="container">
-  <div class="row">
-    <div class="col col-12 col-d-10 push-d-1 col-m-12 push-m-0">
-      <div class="container__inner">
-        <div class="contaniner__inner-box">
-          <div class="row grid">
-            {% if site.posts.size > 0 %}
-              {% for post in paginator.posts %}
-                {% include article-content.html %}
-              {% endfor %}
-            {% endif %}
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-{% include pagination.html %}
+{% include home.html %}
