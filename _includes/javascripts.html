@@ -23,7 +23,7 @@
     };
   }());
 </script>
-{% if page.url == '/' or page.layout == 'tag_page' or paginator %}
+{% if page.layout == 'tag_page' or paginator %}
 <script defer src="{{ site.baseurl }}/js/vendors/masonry.pkgd.min.js"></script>
 <script defer src="{{ site.baseurl }}/js/vendors/imagesloaded.pkgd.min.js"></script>
 {% endif %}
