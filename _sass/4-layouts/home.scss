@@ -132,7 +132,6 @@
 /* Blog archive header */
 .blog-head { margin: 140px 0 32px; @media only screen and (max-width: $mobile) { margin-top: 104px; } }
 .blog-head__title { font-size: clamp(36px, 5vw, 52px); margin: 0 0 8px; }
-.blog-head__desc { color: var(--ink-quiet); margin: 0; }
 
 @media (prefers-reduced-motion: reduce) { .hm * { transition: none !important; } }
 
