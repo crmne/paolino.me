@@ -1,0 +1,113 @@
+/* Motion: quick, small, and only for people whose system doesn't ask for
+   less. Nothing here hides content without it: with reduced motion, or in a
+   browser without scroll-driven animations, every element simply shows.
+
+   Transforms that play once use `backwards` fill, so hover and press styles
+   take over when they end. Hover lifts use the separate `translate` and
+   `scale` properties, so they never fight an animation's `transform`. */
+
+$ease-out: cubic-bezier(.22, 1, .36, 1);
+$ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+
+@keyframes pm-avatar-in {
+  0% { opacity: 0; transform: scale(.82) rotate(-6deg); box-shadow: 0 0 0 var(--accent); }
+  55% { opacity: 1; box-shadow: 0 0 0 var(--accent); }
+  100% { opacity: 1; transform: none; box-shadow: 7px 7px 0 var(--accent); }
+}
+
+@keyframes pm-rise-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes pm-pop-in {
+  from { opacity: 0; transform: translateY(10px) scale(.6); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes pm-card-in {
+  from { opacity: 0; transform: translateY(36px) scale(.97); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+  /* The introduction: portrait, name, bio, then the icons one by one. */
+  .author .author-avatar {
+    animation: pm-avatar-in .9s $ease-out backwards;
+    transition: translate .35s $ease-spring, box-shadow .35s $ease-spring;
+    img { transition: scale .5s $ease-out; }
+
+    &:hover {
+      translate: -3px -3px;
+      box-shadow: 11px 11px 0 var(--accent);
+      img { scale: 1.06; }
+    }
+
+    &:active {
+      translate: 4px 4px;
+      box-shadow: 2px 2px 0 var(--accent);
+      transition-duration: .08s;
+    }
+  }
+
+  .author__name { animation: pm-rise-in .6s .25s $ease-out backwards; }
+  .author__desc { animation: pm-rise-in .6s .38s $ease-out backwards; }
+
+  .author .contact__item {
+    animation: pm-pop-in .5s $ease-spring backwards;
+    @for $i from 1 through 8 {
+      &:nth-child(#{$i}) { animation-delay: #{.5s + $i * .06s}; }
+    }
+  }
+
+  .contact__link {
+    transition: translate .3s $ease-spring, rotate .3s $ease-spring, color .2s, background-color .2s;
+    &:hover { translate: 0 -3px; rotate: -8deg; }
+    &:active { translate: 0 0; scale: .9; transition-duration: .08s; }
+  }
+
+  /* Post cards rise into place as they scroll into view. Masonry places the
+     cards, so the animation runs on what's inside them. */
+  @supports (animation-timeline: view()) {
+    .grid__post > * {
+      animation: pm-card-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+    .grid__post > .article__content { animation-range: entry 0% entry 60%; }
+  }
+
+  .grid__post > * { transition: translate .35s $ease-out; }
+  .grid__post:hover > * { translate: 0 -5px; }
+
+  .article__image {
+    overflow: hidden;
+    border-radius: 8px;
+    img { transition: scale .6s $ease-out; }
+    &:hover img { scale: 1.04; }
+  }
+
+  /* Buttons and the theme switch answer a press. */
+  .button { transition: background-color .3s, color .3s, scale .15s $ease-out; }
+  .button:active { scale: .96; }
+  .load-more-posts ion-icon { transition: translate .3s $ease-spring; }
+  .load-more-posts:hover ion-icon { translate: 0 3px; }
+
+  .nav__icon-theme { transition: rotate .5s $ease-spring, scale .15s; }
+  .nav__icon-theme:hover { rotate: 20deg; }
+  .nav__icon-theme:active { scale: .88; }
+
+  /* Switching theme reveals the new one in a circle from the switch
+     (common.js); the default crossfade is turned off for it. */
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+  }
+}
+
+@media only screen and (max-width: $mobile) {
+  .author .author-avatar,
+  .author .author-avatar:hover { box-shadow: 5px 5px 0 var(--accent); }
+}

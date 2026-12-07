@@ -221,9 +221,29 @@ document.addEventListener('DOMContentLoaded', function() {
   if (themeToggle) {
     themeToggle.addEventListener('click', function() {
       var next = currentTheme() === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      try { window.localStorage.setItem('theme', next); } catch (error) {}
-      syncThemeControls();
+      function apply() {
+        document.documentElement.setAttribute('data-theme', next);
+        try { window.localStorage.setItem('theme', next); } catch (error) {}
+        syncThemeControls();
+      }
+
+      // The new theme spreads out in a circle from the switch, where the
+      // browser can and the visitor hasn't asked for less motion.
+      var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!document.startViewTransition || still) {
+        apply();
+        return;
+      }
+      var box = themeToggle.getBoundingClientRect();
+      var x = box.left + box.width / 2;
+      var y = box.top + box.height / 2;
+      var radius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+      document.startViewTransition(apply).ready.then(function() {
+        document.documentElement.animate(
+          { clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + radius + 'px at ' + x + 'px ' + y + 'px)'] },
+          { duration: 550, easing: 'cubic-bezier(.22, 1, .36, 1)', pseudoElement: '::view-transition-new(root)' }
+        );
+      }).catch(function() {});
     });
   }
 
