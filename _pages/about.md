@@ -11,7 +11,7 @@ image_alt: Portrait of Carmine Paolino
 
 I'm Carmine Paolino, a software engineer, founder, and musician in Berlin. I build products, frameworks, and open-source tools across AI, Ruby, and native desktop software. I run [Plenty][plenty], the company behind this work.
 
-I created [RubyLLM][rubyllm], a framework for building AI applications in Ruby, and build [Chat with Work][chatwithwork], AI bots in Europe that work across your team's tools while you decide. My developer tools include [ArchSpec][archspec] for executable architecture rules, [Schematist][schematist] for JSON Schema, and [Kamal Backup][kamalbackup] for database and file backups.
+I created [RubyLLM][rubyllm], a framework for building AI applications in Ruby, and build [Chat with Work][chatwithwork], AI bots in Europe that work across your team's tools while you decide. My developer tools include [Takt][takt], a job scheduler for coding agents, [ArchSpec][archspec] for executable architecture rules, [Schematist][schematist] for JSON Schema, and [Kamal Backup][kamalbackup] for database and file backups.
 
 I also build native desktop apps: [Spotifast][spotifast], a Spotify client, and [ZapFast][zapfast], a WhatsApp client. On Linux, I work on [hyprmoncfg][hyprmoncfg] and [Omarchy plugins][omarchyplugins]. My [project directory][projects] collects what I build and maintain.
 
@@ -26,6 +26,7 @@ I got into open source early, running the Italian [Gentoo Linux][gentoo] communi
 Before Plenty, I co-founded [Freshflow][freshflow]: AI that tells supermarkets how much fresh produce to order so less of it ends up in the bin.
 
 [plenty]: https://plenty.is
+[takt]: https://takt.now
 [archspec]: https://archspecrb.dev
 [schematist]: https://github.com/crmne/schematist
 [kamalbackup]: https://kamal-backup.dev
