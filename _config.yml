@@ -82,7 +82,7 @@ projects:
   description: A free, open-source app for logging cluster headaches, spotting patterns, and sharing records with your doctor.
 - name: Takt
   link: https://takt.now
-  image: {path: /assets/images/projects/og/takt-97b9a181.webp, width: 512, height: 512, alt: "The Takt mark", style: logo}
+  image: {path: /assets/images/projects/og/takt-7806c7ad.webp, width: 1200, height: 630, alt: "Takt: Build your software factory on every computer you own, beside the Takt dashboard with jobs on three machines", style: screenshot}
   category: Libraries & developer tools
   description: The job scheduler for coding agents. Takt runs your agents' builds and tests on every computer you own, so the one you're using never freezes.
   featured: true

@@ -27,6 +27,7 @@ commands because they have no dedicated share artwork.
 | hyprmoncfg | [Published social image](https://hyprmoncfg.dev/assets/images/screenshots/layout-dark.png) from [hyprmoncfg](https://hyprmoncfg.dev) |
 | Kamal Backup | [Published social image](https://kamal-backup.dev/assets/images/logo.svg) from [Kamal Backup](https://kamal-backup.dev) |
 | Jekyll VitePress | [Published social image](https://jekyll-vitepress.dev/assets/images/screenshots/home-light.png) from [Jekyll VitePress](https://jekyll-vitepress.dev) |
+| Takt | [Published social image](https://takt.now/assets/images/og.png) from [Takt](https://takt.now) |
 | native-packages | [Published social image](https://native-packages.dev/assets/images/launch-film-poster.jpg) from [native-packages](https://native-packages.dev) |
 | fastframe | [Published social image](https://fastframe.dev/assets/images/logo.svg) from [fastframe](https://fastframe.dev) |
 | OmaStats | [Published preview](https://raw.githubusercontent.com/crmne/omastats/main/preview.png) from [OmaStats](https://github.com/crmne/omastats) |
