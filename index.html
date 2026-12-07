@@ -6,7 +6,39 @@ image:
   path: /images/og-home.png
   width: 1200
   height: 630
-  alt: "Carmine Paolino: I build AI products and the open-source tools under them."
+  alt: "Carmine Paolino: AI frameworks, products, native apps and developer tools."
 ---
 
-{% include home.html %}
+{% include author.html %}
+
+<div class="container">
+  <div class="row">
+    <div class="col col-12 col-d-10 push-d-1 col-m-12 push-m-0">
+      <div class="container__inner">
+        <div class="contaniner__inner-box">
+          <div class="row grid">
+            {% for post in site.posts limit: site.paginate %}
+              {% include article-content.html %}
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% if site.posts.size > site.paginate %}
+<!-- begin pagination: the next page of posts is /blog/page2/ -->
+<nav class="pagination">
+  <div class="container">
+    <div class="row">
+      <div class="col col-12 load-more">
+        <div class="load-more-section">
+          <a class="load-more-posts button button--primary" href="{{ '/blog/page2/' | relative_url }}" rel="next">Load Posts <ion-icon name="arrow-down-outline"></ion-icon></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- end pagination -->
+{% endif %}

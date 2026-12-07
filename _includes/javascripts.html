@@ -23,13 +23,20 @@
     };
   }());
 </script>
-{% if page.layout == 'tag_page' or paginator %}
+{% if page.url == '/' or page.layout == 'tag_page' or paginator %}
 <script defer src="{{ site.baseurl }}/js/vendors/masonry.pkgd.min.js"></script>
 <script defer src="{{ site.baseurl }}/js/vendors/imagesloaded.pkgd.min.js"></script>
 {% endif %}
 <script defer src="{{ site.baseurl }}/js/common.js"></script>
 {% if paginator.next_page_path %}
   {% assign pagination_next_url = paginator.next_page_path | prepend: site.baseurl %}
+  {% assign pagination_next_page = paginator.next_page %}
+  {% assign pagination_total_pages = paginator.total_pages %}
+{% elsif page.url == '/' and site.posts.size > site.paginate %}
+  {% comment %}The home page shows the blog's first page, so Load Posts continues from /blog/page2/.{% endcomment %}
+  {% assign pagination_next_url = "/blog/page2/" | prepend: site.baseurl %}
+  {% assign pagination_next_page = 2 %}
+  {% assign pagination_total_pages = site.posts.size | plus: site.paginate | minus: 1 | divided_by: site.paginate %}
 {% else %}
   {% assign pagination_next_url = "" %}
 {% endif %}
@@ -38,8 +45,8 @@
   var base_url = "{{ site.baseurl }}",
     pagination_page_path_template = "{{ pagination_page_path_template }}",
     pagination_next_url = "{{ pagination_next_url }}",
-    pagination_next_page_number = {% if paginator.next_page %}{{ paginator.next_page }}{% else %}null{% endif %},
-    pagination_available_pages_number = {% if paginator.total_pages %}{{ paginator.total_pages }}{% else %}0{% endif %};
+    pagination_next_page_number = {% if pagination_next_page %}{{ pagination_next_page }}{% else %}null{% endif %},
+    pagination_available_pages_number = {% if pagination_total_pages %}{{ pagination_total_pages }}{% else %}0{% endif %};
 </script>
 <!-- Ionicons -->
 <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
