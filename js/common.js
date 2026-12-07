@@ -238,7 +238,11 @@ document.addEventListener('DOMContentLoaded', function() {
       var x = box.left + box.width / 2;
       var y = box.top + box.height / 2;
       var radius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
-      document.startViewTransition(apply).ready.then(function() {
+      var root = document.documentElement;
+      root.classList.add('theme-switching');
+      var transition = document.startViewTransition(apply);
+      transition.finished.finally(function() { root.classList.remove('theme-switching'); });
+      transition.ready.then(function() {
         document.documentElement.animate(
           { clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + radius + 'px at ' + x + 'px ' + y + 'px)'] },
           { duration: 550, easing: 'cubic-bezier(.22, 1, .36, 1)', pseudoElement: '::view-transition-new(root)' }

@@ -7,7 +7,7 @@
         <div class="author-inner">
           <div class="author-content">
             {% if site.author.avatar %}
-            <a href="{{site.baseurl}}/about/" class="author-avatar" aria-label="About {{site.author.name}}">
+            <a href="{{site.baseurl}}/about/" class="author-avatar" style="view-transition-name: portrait" aria-label="About {{site.author.name}}">
               <img src="{{site.baseurl}}{{ site.author.avatar_responsive | default: site.author.avatar }}" alt="Portrait of {{site.author.name}}" class="author-avatar__img"
                 width="{{ site.author.avatar_width }}" height="{{ site.author.avatar_height }}" decoding="async" fetchpriority="high">
             </a>

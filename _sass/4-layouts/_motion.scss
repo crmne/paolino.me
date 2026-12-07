@@ -99,15 +99,44 @@ $ease-spring: cubic-bezier(.34, 1.56, .64, 1);
   .nav__icon-theme:active { scale: .88; }
 
   /* Switching theme reveals the new one in a circle from the switch
-     (common.js); the default crossfade is turned off for it. */
-  ::view-transition-old(root),
-  ::view-transition-new(root) {
+     (common.js), with the class theme-switching on the root while it runs, so
+     the page transitions below leave it alone. */
+  html.theme-switching::view-transition-old(root),
+  html.theme-switching::view-transition-new(root) {
     animation: none;
     mix-blend-mode: normal;
   }
+  html.theme-switching .header { view-transition-name: none; }
 }
 
 @media only screen and (max-width: $mobile) {
   .author .author-avatar,
   .author .author-avatar:hover { box-shadow: 5px 5px 0 var(--accent); }
+}
+
+/* Page transitions between pages of the site, where the browser supports
+   them: the header stays put, the page underneath rises in, and a post's
+   card image and title grow into the post's own (the names are set inline
+   in article-content.html and post.html). The portrait on the home page
+   moves into the About page's photo. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+
+  .header { view-transition-name: site-header; }
+
+  ::view-transition-group(*) {
+    animation-duration: .45s;
+    animation-timing-function: $ease-out;
+  }
+
+  ::view-transition-old(root) { animation: .2s ease-in both pm-page-out; }
+  ::view-transition-new(root) { animation: .45s .05s $ease-out both pm-page-in; }
+}
+
+@keyframes pm-page-out {
+  to { opacity: 0; transform: translateY(-8px); }
+}
+
+@keyframes pm-page-in {
+  from { opacity: 0; transform: translateY(16px); }
 }
