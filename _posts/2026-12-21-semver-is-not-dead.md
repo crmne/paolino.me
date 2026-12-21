@@ -4,6 +4,7 @@ title: "SemVer Is Not Dead"
 date: 2026-12-21
 description: "Nokogiri is moving from SemVer to DateVer. Drop backports and ship fast majors instead, and keep the breaking-change signal Bundler and coding agents need."
 tags: [Ruby, Open Source, AI, Agents, Software Development, Bundler]
+sendfox_campaign_id: 3182765
 ---
 On December 18, Mike Dalessio published ["Semantic Versioning is Dead"](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html) and announced that after Nokogiri v1.19, he plans to switch Nokogiri (and eventually `sqlite3`, `loofah`, and `mechanize`) to date-based versions like `v2026.12.31`. No backports, no release branches, straight from `main`, with rich changelogs and agent migration skills instead.
 
