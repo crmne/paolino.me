@@ -52,13 +52,13 @@ projects:
   link: https://chatwithwork.com
   image: {path: /assets/images/projects/og/chat-with-work-50c03d35.webp, width: 1200, height: 630, alt: "Chat with Work: AI bots that work for you. They work. You decide.", style: screenshot}
   category: Apps
-  description: AI bots in Europe. They work. You just decide. Bots do your team's chores across over 2,000 integrations by themselves, and anything that needs you waits in one queue. Hosted in Germany with every model in the EU, on every plan, or on your own servers.
+  description: AI bots that work for you. They work. You decide. Bots do your team's chores across more than 1,900 integrations by themselves, and anything that needs you waits in one queue. Hosted in Germany with every model in the EU, on every plan, or on your own servers.
   featured: true
 - name: Solco
   link: https://getsolco.com
   image: {path: /assets/images/projects/og/solco-95c6c46b.webp, width: 1200, height: 630, alt: "Solco: Stop preparing your tracks, above an audio waveform", style: screenshot}
   category: Apps
-  description: The DJ library app. Stop preparing your tracks. Solco grids, keys, sorts, and tags every download, then writes the USB your CDJs read. In private alpha.
+  description: The DJ library app. Stop preparing your tracks. Solco grids, keys, sorts, and tags every download, then writes the USB your CDJs read. In free private beta.
 - name: Spotifast
   link: https://spotifast.rocks
   image: {path: /assets/images/projects/og/spotifast-54c03df5.webp, width: 1200, height: 630, alt: "Spotifast: Spotify, native and fast. A desktop app with an equalizer, Winamp skins and MilkDrop, above its home screen", style: screenshot}
@@ -74,10 +74,10 @@ projects:
   link: https://tonepush.rocks
   image: {path: /assets/images/projects/og/tonepush-e4b97e80.webp, width: 1200, height: 630, alt: "TonePush: Find the tone. Play it on your pedal, above a chain of effect blocks", style: screenshot}
   category: Apps
-  description: Guitar tones for your pedal. A catalog website to find presets by artist, song, or original sound and see their signal chains, plus a free, open-source desktop editor that loads them onto your HX Stomp.
+  description: Guitar tones for your pedal. A catalog website to find presets by artist, song, or original sound and see their signal chains, plus a free, open-source desktop editor that loads them onto your Line 6 HX pedal or StompStation PRO.
 - name: Cluster Headache Tracker
   link: https://clusterheadachetracker.com
-  image: {path: /assets/images/projects/og/cluster-headache-tracker-654f6988.webp, width: 1024, height: 1024, alt: "Cluster Headache Tracker logo", style: logo}
+  image: {path: /assets/images/projects/og/cluster-headache-tracker-7946fdef.webp, width: 1200, height: 630, alt: "Cluster Headache Tracker: Log attacks. Spot patterns. Show your doctor. Beside the app’s charts, attack timer, and timeline", style: screenshot}
   category: Apps
   description: A free, open-source app for logging cluster headaches, spotting patterns, and sharing records with your doctor.
 - name: Takt
@@ -88,20 +88,20 @@ projects:
   featured: true
 - name: RubyLLM
   link: https://rubyllm.com
-  image: {path: /assets/images/projects/og/rubyllm-388d78c4.webp, width: 1200, height: 630, alt: "RubyLLM: The Ruby AI framework", style: screenshot}
+  image: {path: /assets/images/projects/og/rubyllm-38f42216.webp, width: 1200, height: 630, alt: "RubyLLM: The Ruby AI framework. You don't need Python or JavaScript for AI. Use Ruby.", style: screenshot}
   category: Libraries & developer tools
   description: A Ruby framework for AI applications, with a consistent interface to major providers. Build agents, chat, structured outputs, and multimodal applications.
   featured: true
+- name: skill
+  link: https://github.com/crmne/skill
+  image: {path: /assets/images/projects/og/skill-b52f9d22.webp, width: 1200, height: 630, alt: "skill: Agent Skills, from Ruby. Beside a terminal installing two skills", style: screenshot}
+  category: Libraries & developer tools
+  description: Install Agent Skills into RubyLLM apps and coding agents, from Ruby. Finds them on skills.sh and in GitHub repositories, and records each one in a lockfile.
 - name: MXC for Ruby
   link: https://crmne.github.io/mxc/
-  image: {path: /assets/images/projects/mxc.svg, width: 800, height: 450, alt: "MXC for Ruby code setting readable and writable paths and a timeout for a sandboxed command", style: screenshot}
+  image: {path: /assets/images/projects/og/mxc-beb11823.webp, width: 1200, height: 630, alt: "MXC for Ruby: Untrusted commands, in a sandbox. Beside code that sets readable and writable paths and a timeout", style: screenshot}
   category: Libraries & developer tools
   description: Run untrusted commands in an OS sandbox from Ruby, with policies for files, network access, and timeouts. An unofficial Ruby binding to Microsoft's MXC.
-- name: devhost
-  link: https://github.com/crmne/devhost
-  image: {path: /assets/images/projects/devhost.svg, width: 800, height: 450, alt: "devhost commands for running Rails and Jekyll with stable HTTPS localhost URLs", style: screenshot}
-  category: Libraries & developer tools
-  description: Stable HTTPS localhost URLs for Rails, Jekyll, and other local servers on Linux. Each repository and worktree gets its own address, with Caddy handling HTTPS.
 - name: ArchSpec
   link: https://archspecrb.dev
   image: {path: /assets/images/projects/og/archspec-00441c73.webp, width: 1200, height: 630, alt: "ArchSpec: Executable architecture specifications for Ruby and Rails", style: screenshot}
@@ -110,30 +110,45 @@ projects:
   featured: true
 - name: Schematist
   link: https://github.com/crmne/schematist
-  image: {path: /assets/images/projects/schematist.webp, width: 800, height: 575, alt: "A JSON Schema definition written with Schematist", style: screenshot}
+  image: {path: /assets/images/projects/og/schematist-5317c522.webp, width: 1200, height: 630, alt: "Schematist: JSON Schema, the Ruby way. Beside a schema with a conditional tax details object", style: screenshot}
   category: Libraries & developer tools
   description: A Ruby DSL for JSON Schema, formerly RubyLLM::Schema. Describe API payloads, configuration, and structured AI outputs.
   featured: true
 - name: hyprmoncfg
   link: https://hyprmoncfg.dev
-  image: {path: /assets/images/projects/og/hyprmoncfg-579f6b9a.webp, width: 1200, height: 676, alt: "The hyprmoncfg layout editor with two example monitors", style: screenshot}
+  image: {path: /assets/images/projects/og/hyprmoncfg-2412f937.webp, width: 1200, height: 630, alt: "hyprmoncfg: Multi-monitor layouts for Hyprland, beside the layout editor with three sample monitors", style: screenshot}
   category: Libraries & developer tools
   description: Arrange Hyprland monitors and save display profiles without doing coordinate math.
   featured: true
+- name: MQTT Alive Daemon
+  link: https://github.com/crmne/mqtt-alive-daemon
+  image: {path: /assets/images/projects/og/mqtt-alive-daemon-ef9f73c3.webp, width: 1200, height: 630, alt: "MQTT Alive Daemon: Any computer, in Home Assistant. Beside an example configuration", style: screenshot}
+  category: Libraries & developer tools
+  description: Turn any computer into a Home Assistant device. See which of your machines are up, and make a sensor out of any shell command, on Linux, macOS, and Windows.
+- name: Assetto Corsa Setup
+  link: https://github.com/crmne/assetto-corsa-setup
+  image: {path: /assets/images/projects/og/assetto-corsa-setup-fa82bedf.webp, width: 1200, height: 630, alt: "Assetto Corsa Setup: Assetto Corsa on Linux. One command.", style: screenshot}
+  category: Libraries & developer tools
+  description: One command to run Assetto Corsa on Linux, with Content Manager and Custom Shaders Patch installed and configured.
 - name: Kamal Backup
   link: https://kamal-backup.dev
-  image: {path: /assets/images/projects/og/kamal-backup-63278786.webp, width: 800, height: 800, alt: "Kamal Backup logo", style: logo}
+  image: {path: /assets/images/projects/og/kamal-backup-abd3b4a2.webp, width: 1200, height: 630, alt: "kamal-backup: Rails backups in one Kamal accessory, beside a terminal listing snapshots and a passed restore drill", style: screenshot}
   category: Libraries & developer tools
   description: Scheduled database and file backups for Rails applications deployed with Kamal.
   featured: true
+- name: RDocPress
+  link: https://rdocpress.dev
+  image: {path: /assets/images/projects/og/rdocpress-35c8b4ff.webp, width: 1200, height: 630, alt: "RDocPress: Ruby deserves beautiful documentation", style: screenshot}
+  category: Libraries & developer tools
+  description: VitePress for Ruby. Your Markdown guides and your RDoc API reference in one documentation site, from one gem, with no Node.js.
 - name: Jekyll VitePress
   link: https://jekyll-vitepress.dev
-  image: {path: /assets/images/projects/og/jekyll-vitepress-d9813c6e.webp, width: 1200, height: 750, alt: "The Jekyll VitePress Theme home page: Ruby Deserves Beautiful Docs", style: screenshot}
+  image: {path: /assets/images/projects/og/jekyll-vitepress-61f9ebe2.webp, width: 1200, height: 630, alt: "Jekyll VitePress Theme: Ruby Deserves Beautiful Documentation, beside a docs page built with it", style: screenshot}
   category: Libraries & developer tools
   description: A documentation theme that brings VitePress-style navigation, search, and polish to Jekyll.
 - name: native-packages
   link: https://native-packages.dev
-  image: {path: /assets/images/projects/og/native-packages-be56ae02.webp, width: 1200, height: 675, alt: "native-packages: One config. Every package.", style: screenshot}
+  image: {path: /assets/images/projects/og/native-packages-fda04338.webp, width: 1200, height: 630, alt: "native-packages: One config. Every package.", style: screenshot}
   category: Libraries & developer tools
   description: Turn your built application into Linux packages, macOS disk images, and Windows installers, then publish releases.
 - name: fastframe
@@ -141,99 +156,120 @@ projects:
   image: {path: /assets/images/projects/og/fastframe-d2d443d3.webp, width: 1200, height: 630, alt: "fastframe: egui on rails, beside a fastframe music app", style: screenshot}
   category: Libraries & developer tools
   description: egui on rails. The shared Rust foundation of my native desktop apps, with desktop-aware text rendering, themes, a tray, and self-update.
+- name: Copilot Triage
+  link: https://github.com/marketplace/actions/copilot-triage
+  image: {path: /assets/images/projects/og/copilot-triage-00c6b5cf.webp, width: 1200, height: 630, alt: "Copilot Triage: Turn off the email. Open the board. Above a board of issues sorted into Sign off, Decide, Do, and Their move", style: screenshot}
+  category: Libraries & developer tools
+  description: A GitHub Action that triages issues, discussions, and pull requests. It labels them, answers from your docs when it can, and sorts everything into one board by what it needs from you. Runs on your Copilot allowance or your own API key.
+  featured: true
 - name: Calendar for Omarchy
   link: https://github.com/crmne/omarchy-calendar
-  image: {path: /assets/images/projects/previews/omarchy-calendar-609e0574.webp, width: 1600, height: 1000, alt: "Calendar for Omarchy's month view open from the Omarchy bar", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-calendar-609e0574.webp, width: 1600, height: 1000, alt: "Calendar for Omarchy's month view open from the Omarchy bar", style: screenshot, position: "center top"}
   category: Omarchy plugins
   description: Your calendar in the Omarchy bar, with events on the month grid, a day view, Quick Add, reminders, and HEY time tracking. Shows HEY, Google Calendar, and any calendar feed together. Formerly OmaCal.
 - name: Files for Omarchy
   link: https://github.com/crmne/omarchy-files
-  image: {path: /assets/images/projects/previews/omarchy-files-94c74112.webp, width: 1600, height: 1000, alt: "Files for Omarchy searching files and previewing one", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-files-94c74112.webp, width: 1600, height: 1000, alt: "Files for Omarchy searching files and previewing one", style: screenshot, position: "center top"}
   category: Omarchy plugins
   description: Find files and folders as you type, browse into directories, then open, copy, share, or trash a result from its actions panel.
 - name: MOZA for Omarchy
   link: https://github.com/crmne/omarchy-moza
-  image: {path: /assets/images/projects/previews/omarchy-moza-6d91e9ad.webp, width: 1600, height: 1000, alt: "MOZA for Omarchy's wheelbase and rev light controls", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-moza-6d91e9ad.webp, width: 1600, height: 1000, alt: "MOZA for Omarchy's wheelbase and rev light controls", style: screenshot, position: "center top"}
   category: Omarchy plugins
   description: Native controls for MOZA racing hardware, with wheelbase and pedal settings, presets, live inputs, and rev lights powered by Boxflat and moza-rev.
 - name: OmaStats
   link: https://plugins.omarchy.org/plugin.html?id=crmne.omastats
-  image: {path: /assets/images/projects/previews/omastats-005d0500.webp, width: 1600, height: 1000, alt: "OmaStats showing live CPU graphs from the Omarchy bar", style: screenshot}
+  image: {path: /assets/images/projects/previews/omastats-005d0500.webp, width: 1600, height: 1000, alt: "OmaStats showing live CPU graphs from the Omarchy bar", style: screenshot, position: "center top"}
   category: Omarchy plugins
   description: System monitoring in the bar, with live graphs for CPU, memory, disks, network, temperatures, and battery.
 - name: OmaTasks for Todoist
   link: https://github.com/crmne/omatasks
-  image: {path: /assets/images/projects/previews/omatasks-b1ed716c.webp, width: 1600, height: 1000, alt: "OmaTasks for Todoist's Today list in the Omarchy bar", style: screenshot}
+  image: {path: /assets/images/projects/previews/omatasks-806dbae5.webp, width: 1200, height: 750, alt: "OmaTasks for Todoist: your Todoist tasks in the Omarchy bar, with the next one always in view", style: screenshot, position: "center top"}
   category: Omarchy plugins
   description: Todoist in the bar, with Today, Inbox, and Upcoming views, Quick Add, task editing, and drag-to-reorder that syncs across your devices.
 - name: Ultimate Guitar Tabs
   link: https://plugins.omarchy.org/plugin.html?id=crmne.ultimate-guitar
-  image: {path: /assets/images/projects/previews/omarchy-ultimate-guitar-426e640d.webp, width: 1600, height: 1000, alt: "Ultimate Guitar Tabs showing a tab from the Omarchy bar", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-ultimate-guitar-426e640d.webp, width: 1600, height: 1000, alt: "Ultimate Guitar Tabs showing a tab from the Omarchy bar", style: screenshot, position: "center top"}
   category: Omarchy plugins
   description: The tab for whatever you're playing, right in the bar. Switch instruments and versions, and auto-scroll while you play.
 - name: Lyrics Synced with Music
   link: https://plugins.omarchy.org/plugin.html?id=crmne.lyrics
-  image: {path: /assets/images/projects/previews/omarchy-lyrics-f818a350.webp, width: 1600, height: 1000, alt: "Lyrics Synced with Music showing the current song's lyrics", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-lyrics-f818a350.webp, width: 1600, height: 1000, alt: "Lyrics Synced with Music showing the current song's lyrics", style: screenshot, position: "center top"}
   category: Omarchy plugins
   description: Lyrics that follow your music line by line, with click-to-seek, timing adjustments, and a resizable reader.
 - name: hyprmoncfg for Omarchy
   link: https://plugins.omarchy.org/plugin.html?id=crmne.hyprmoncfg
-  image: {path: /assets/images/projects/omarchy-hyprmoncfg.webp, width: 800, height: 500, alt: "The hyprmoncfg monitor layout editor and display settings in Omarchy", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-hyprmoncfg-cf4ea1af.webp, width: 1200, height: 750, alt: "hyprmoncfg for Omarchy: arrange your displays on a canvas, with the settings of the selected display beside it", style: screenshot, position: "center top"}
   category: Omarchy plugins
   description: The desktop panel for hyprmoncfg, with a visual layout editor, per-display brightness, and profiles that follow your connected monitors.
+- name: hyprmoncfg Workspaces
+  link: https://github.com/crmne/omarchy-hyprmoncfg-workspaces
+  image: {path: /assets/images/projects/previews/omarchy-hyprmoncfg-workspaces-f11438bd.webp, width: 1200, height: 750, alt: "hyprmoncfg Workspaces: your workspaces in the bar, grouped by the screen they are on", style: screenshot, position: "center top"}
+  category: Omarchy plugins
+  description: Your workspaces in the bar, grouped by the screen they are on. Click a number to focus it on its own monitor.
+- name: Global Workspaces
+  link: https://github.com/crmne/omarchy-global-workspaces
+  image: {path: /assets/images/projects/previews/omarchy-global-workspaces-b038deda.webp, width: 1200, height: 750, alt: "Global Workspaces: one set of workspace numbers across two monitors", style: screenshot, position: "center top"}
+  category: Omarchy plugins
+  description: One set of workspace numbers across every monitor, the way Omarchy used to have it. Workspace 2 is workspace 2 wherever you click it.
 - name: Active Window + Icon
   link: https://plugins.omarchy.org/plugin.html?id=crmne.active-window
-  image: {path: /assets/images/projects/previews/omarchy-active-window-c23b7850.webp, width: 1600, height: 1000, alt: "Active Window + Icon settings, with the focused app's title and icon in the bar", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-active-window-c23b7850.webp, width: 1600, height: 1000, alt: "Active Window + Icon settings, with the focused app's title and icon in the bar", style: screenshot, position: "center top"}
   category: Omarchy plugins
   description: The focused application's title and real desktop icon in the bar, with adjustable sizing, saturation, and an icon-only mode.
 - name: Media Controls + Album Art
   link: https://plugins.omarchy.org/plugin.html?id=crmne.mpris
-  image: {path: /assets/images/projects/previews/omarchy-mpris-a6f7a74a.webp, width: 1600, height: 1000, alt: "Media Controls + Album Art showing the playing track and its settings", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-mpris-82e29361.webp, width: 1200, height: 750, alt: "Media Controls + Album Art: what's playing, its cover and its controls in the Omarchy bar", style: screenshot, position: "center top"}
   category: Omarchy plugins
   description: Playback controls, live album art, and track details for Spotify and other desktop players, adapting to the space in your bar.
 - name: Omarchy Rescue
   link: https://github.com/crmne/omarchy-rescue
-  image: {path: /assets/images/projects/previews/omarchy-rescue-cb8c9db3.webp, width: 1280, height: 800, alt: "The Omarchy Rescue welcome screen listing its recovery commands", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-rescue-cb8c9db3.webp, width: 1280, height: 800, alt: "The Omarchy Rescue welcome screen listing its recovery commands", style: screenshot, position: "center top"}
   category: Omarchy tools & themes
   description: A bootable rescue USB for Omarchy, with recovery tools and Claude Code, Codex, and OpenCode to help diagnose and repair a machine that will not boot.
+- name: OMAfish
+  link: https://github.com/crmne/omafish
+  image: {path: /assets/images/projects/og/omafish-a8fcc641.webp, width: 1200, height: 630, alt: "OMAfish: Omarchy’s shell, in fish. Beside commands that save and reopen a workspace", style: screenshot}
+  category: Omarchy tools & themes
+  description: Omarchy's shell setup, ported to fish, with Git abbreviations and project workspaces that reopen with their AI conversations.
 - name: Plenty Dark
   link: https://github.com/crmne/omarchy-plenty-dark-theme
-  image: {path: /assets/images/projects/previews/omarchy-plenty-dark-theme-17ca8c4c.webp, width: 1600, height: 1000, alt: "The Plenty Dark theme on the Omarchy desktop", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-plenty-dark-theme-17ca8c4c.webp, width: 1600, height: 1000, alt: "The Plenty Dark theme on the Omarchy desktop", style: screenshot, position: "center top"}
   category: Omarchy tools & themes
   description: Ink-black surfaces, warm text, and a vermilion accent, with wallpapers and a boot unlock logo from Plenty.
 - name: Plenty Light
   link: https://github.com/crmne/omarchy-plenty-light-theme
-  image: {path: /assets/images/projects/previews/omarchy-plenty-light-theme-357d7202.webp, width: 1600, height: 1000, alt: "The Plenty Light theme on the Omarchy desktop", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-plenty-light-theme-357d7202.webp, width: 1600, height: 1000, alt: "The Plenty Light theme on the Omarchy desktop", style: screenshot, position: "center top"}
   category: Omarchy tools & themes
   description: Paper, ink, and a vermilion accent, with wallpapers and a boot unlock logo from Plenty.
 - name: RubyLLM Dark
   link: https://github.com/crmne/omarchy-ruby-llm-dark-theme
-  image: {path: /assets/images/projects/previews/omarchy-ruby-llm-dark-theme-7ca23f18.webp, width: 1600, height: 1000, alt: "The RubyLLM Dark theme on the Omarchy desktop", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-ruby-llm-dark-theme-7ca23f18.webp, width: 1600, height: 1000, alt: "The RubyLLM Dark theme on the Omarchy desktop", style: screenshot, position: "center top"}
   category: Omarchy tools & themes
   description: Near-black surfaces, ruby-red accents, and Gruvbox code colors, with RubyLLM wallpapers and a boot unlock logo.
 - name: RubyLLM Light
   link: https://github.com/crmne/omarchy-ruby-llm-light-theme
-  image: {path: /assets/images/projects/previews/omarchy-ruby-llm-light-theme-5c55e63f.webp, width: 1600, height: 1000, alt: "The RubyLLM Light theme on the Omarchy desktop", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-ruby-llm-light-theme-5c55e63f.webp, width: 1600, height: 1000, alt: "The RubyLLM Light theme on the Omarchy desktop", style: screenshot, position: "center top"}
   category: Omarchy tools & themes
   description: Warm paper tones, ruby-red accents, and Gruvbox code colors, with RubyLLM wallpapers and a boot unlock logo.
 - name: Chat with Work Dark
   link: https://github.com/crmne/omarchy-chat-with-work-dark-theme
-  image: {path: /assets/images/projects/previews/omarchy-chat-with-work-dark-theme-76b75242.webp, width: 1600, height: 1000, alt: "The Chat with Work Dark theme on the Omarchy desktop", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-chat-with-work-dark-theme-76b75242.webp, width: 1600, height: 1000, alt: "The Chat with Work Dark theme on the Omarchy desktop", style: screenshot, position: "center top"}
   category: Omarchy tools & themes
   description: Deep blue surfaces with violet and rainbow accents, Chat with Work wallpapers, and a matching boot unlock logo.
 - name: Chat with Work Light
   link: https://github.com/crmne/omarchy-chat-with-work-light-theme
-  image: {path: /assets/images/projects/previews/omarchy-chat-with-work-light-theme-d72628a4.webp, width: 1600, height: 1000, alt: "The Chat with Work Light theme on the Omarchy desktop", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-chat-with-work-light-theme-d72628a4.webp, width: 1600, height: 1000, alt: "The Chat with Work Light theme on the Omarchy desktop", style: screenshot, position: "center top"}
   category: Omarchy tools & themes
   description: Cool, light surfaces with violet and rainbow accents, Chat with Work wallpapers, and a matching boot unlock logo.
 - name: Solco Dark
   link: https://github.com/crmne/omarchy-solco-dark-theme
-  image: {path: /assets/images/projects/previews/omarchy-solco-dark-theme-869111e6.webp, width: 1600, height: 1000, alt: "The Solco Dark theme on the Omarchy desktop", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-solco-dark-theme-869111e6.webp, width: 1600, height: 1000, alt: "The Solco Dark theme on the Omarchy desktop", style: screenshot, position: "center top"}
   category: Omarchy tools & themes
   description: Dark surfaces with violet accents and a blue-to-orange glow, Solco wallpapers, and a matching boot unlock logo.
 - name: Solco Light
   link: https://github.com/crmne/omarchy-solco-light-theme
-  image: {path: /assets/images/projects/previews/omarchy-solco-light-theme-549401a4.webp, width: 1600, height: 1000, alt: "The Solco Light theme on the Omarchy desktop", style: screenshot}
+  image: {path: /assets/images/projects/previews/omarchy-solco-light-theme-549401a4.webp, width: 1600, height: 1000, alt: "The Solco Light theme on the Omarchy desktop", style: screenshot, position: "center top"}
   category: Omarchy tools & themes
   description: Soft paper-white surfaces with violet accents, Solco wallpapers, and a matching boot unlock logo.
 - name: Berlin.rb
@@ -253,7 +289,7 @@ projects:
   description: The Berlin music collective I founded and run, bringing house, disco, and funk to the dancefloor.
 - name: Mindscape Productions
   link: https://enterthemindscape.org
-  image: {path: /assets/images/projects/og/mindscape-productions-e7f46add.webp, width: 1200, height: 630, alt: "Mindscape creates spaces where sound, visuals, and people meet.", style: screenshot}
+  image: {path: /assets/images/projects/og/mindscape-productions-46b6f118.webp, width: 1200, height: 630, alt: "Mindscape: Nights for paying attention.", style: screenshot}
   category: Community & music
   description: A Berlin community bringing live music, audiovisual performances, and cultural gatherings together.
 - {name: "RubyLLM & AI Consulting", link: "/work-with-me/#ai-and-ruby-on-rails-consulting", category: "Work with me"}
@@ -350,7 +386,7 @@ structured_data:
       - heading: Core Topics
         content: Ruby, Rails, Jekyll, AI applications, LLM APIs, open source, async Ruby, developer tooling, native desktop applications, Linux, product engineering, startups, music, and communities.
       - heading: Primary Projects
-        content: RubyLLM, Chat with Work, Spotifast, ArchSpec, Schematist, MXC for Ruby, devhost, hyprmoncfg, Kamal Backup, ZapFast, Solco, TonePush, Cluster Headache Tracker, Jekyll VitePress, native-packages, fastframe, Omarchy plugins (Calendar for Omarchy, Files for Omarchy, MOZA for Omarchy, OmaStats, OmaTasks for Todoist, Ultimate Guitar Tabs, Lyrics Synced with Music, hyprmoncfg for Omarchy, Active Window + Icon, and Media Controls + Album Art), Omarchy Rescue, Omarchy themes (Plenty, RubyLLM, Chat with Work, and Solco, each in light and dark), Berlin.rb, Crimson Lake, Floppy Disco, and Mindscape Productions. Explore the directory at https://paolino.me/projects/.
+        content: RubyLLM, Takt, Chat with Work, Spotifast, ArchSpec, Schematist, MXC for Ruby, skill, hyprmoncfg, Kamal Backup, ZapFast, Solco, TonePush, Cluster Headache Tracker, RDocPress, Jekyll VitePress, native-packages, fastframe, Copilot Triage, MQTT Alive Daemon, Assetto Corsa Setup, Omarchy plugins (Calendar for Omarchy, Files for Omarchy, MOZA for Omarchy, OmaStats, OmaTasks for Todoist, Ultimate Guitar Tabs, Lyrics Synced with Music, hyprmoncfg for Omarchy, hyprmoncfg Workspaces, Global Workspaces, Active Window + Icon, and Media Controls + Album Art), Omarchy Rescue, OMAfish, Omarchy themes (Plenty, RubyLLM, Chat with Work, and Solco, each in light and dark), Berlin.rb, Crimson Lake, Floppy Disco, and Mindscape Productions. Explore the directory at https://paolino.me/projects/.
   crawlers:
     - GPTBot
     - PerplexityBot

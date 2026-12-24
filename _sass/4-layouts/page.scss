@@ -75,7 +75,8 @@
 
   .project__media {
     position: relative;
-    aspect-ratio: 16 / 9;
+    // The shape of a share image (1200x630), so none of them is cropped.
+    aspect-ratio: 40 / 21;
     margin-bottom: 20px;
     overflow: hidden;
     border: 1px solid $border-color;
