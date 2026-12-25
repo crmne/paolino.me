@@ -77,7 +77,7 @@ projects:
   description: Guitar tones for your pedal. A catalog website to find presets by artist, song, or original sound and see their signal chains, plus a free, open-source desktop editor that loads them onto your Line 6 HX pedal or StompStation PRO.
 - name: Cluster Headache Tracker
   link: https://clusterheadachetracker.com
-  image: {path: /assets/images/projects/og/cluster-headache-tracker-7946fdef.webp, width: 1200, height: 630, alt: "Cluster Headache Tracker: Log attacks. Spot patterns. Show your doctor. Beside the app’s charts, attack timer, and timeline", style: screenshot}
+  image: {path: /assets/images/projects/og/cluster-headache-tracker-e7ed8934.webp, width: 1200, height: 630, alt: "Cluster Headache Tracker: Log attacks. Spot patterns. Show your doctor. Beside the app’s log, its ten pain-level buttons, and an attack in progress in dark mode", style: screenshot}
   category: Apps
   description: A free, open-source app for logging cluster headaches, spotting patterns, and sharing records with your doctor.
 - name: Takt

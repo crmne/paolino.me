@@ -20,7 +20,7 @@ original card, marked below.
 | Spotifast | [Published social image](https://spotifast.rocks/assets/images/social-card.png) from [Spotifast](https://spotifast.rocks) |
 | ZapFast | [Published social image](https://zapfast.rocks/assets/images/social-card.png) from [ZapFast](https://zapfast.rocks) |
 | TonePush | [Published social image](https://tonepush.rocks/assets/social/tonepush-e6166f7b.png) from [TonePush](https://tonepush.rocks) |
-| Cluster Headache Tracker | Original card (1200x630) with the app logo and three App Store screenshots with sample data, from [the iOS app](https://github.com/crmne/cluster-headache-tracker-ios). The website only publishes its logo as a share image. |
+| Cluster Headache Tracker | Original card (1200x630) with the app logo and three screens of the redesigned app with sample data, from [the v2.5.0 release notes](https://github.com/crmne/cluster-headache-tracker/releases/tag/v2.5.0). The website only publishes its logo as a share image. |
 | RubyLLM | [Published social image](https://rubyllm.com/assets/images/social/index.png) from [RubyLLM](https://rubyllm.com) |
 | ArchSpec | [Published social image](https://archspecrb.dev/assets/images/archspec-social.png) from [ArchSpec](https://archspecrb.dev) |
 | hyprmoncfg | [Published social image](https://hyprmoncfg.dev/assets/images/social-card.png) from [hyprmoncfg](https://hyprmoncfg.dev) |
